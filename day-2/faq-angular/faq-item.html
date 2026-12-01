@@ -1,0 +1,15 @@
+<!-- STRUCTURE of the FAQ item (Angular template) -->
+<div class="faq-item">
+  <button
+    class="faq-question"
+    [attr.aria-expanded]="open()"
+    (click)="toggle()"
+  >
+    {{ question() }}
+    <span class="faq-icon" aria-hidden="true">{{ open() ? '–' : '+' }}</span>
+  </button>
+
+  @if (open()) {
+    <p class="faq-answer">{{ answer() }}</p>
+  }
+</div>
