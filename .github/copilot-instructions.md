@@ -3,7 +3,7 @@
 This is a training project for UX designers. Keep code simple and readable.
 
 ## Design tokens
-- Use only the CSS variables from `day-1/css/tokens.css` for colors, spacing, radius and typography.
+- Use only the CSS variables from `css/tokens.css` (the same file in every folder) for colors, spacing, radius and typography.
 - Never write hex colors, px spacing or font sizes directly in components.
 - Text styles: use `font: var(--text-…)`, for example `font: var(--text-desktop-h4)`.
 
@@ -18,7 +18,12 @@ This is a training project for UX designers. Keep code simple and readable.
 - Respect `prefers-reduced-motion` for any animation.
 
 ## Responsive
-- Mobile first: default styles for small screens, then `@media (min-width: 768px)`.
+- Desktop first: the default styles are for desktop, then `@media (max-width: 1023px)` for tablet and `@media (max-width: 767px)` for mobile – the same breakpoints as in `styles.css`.
+
+## JavaScript
+- Vanilla JavaScript in separate files in a `js/` folder, loaded with `<script src="…" defer>`.
+- Keep data (like prices) in JSON or in one object – don't repeat it in the HTML.
+- Name the state clearly, for example `isOpen` or `billing = "monthly"`.
 
 ## How to answer
 - Make small, focused changes. Don't rewrite files you weren't asked to change.

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Pricing – Pulseboard</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="css/tokens.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="stylesheet" href="css/pricing.css" />
+        <link rel="stylesheet" href="css/buttons.css" />
+    </head>
+
+    <body>
+        <!-- Header -->
+        <header class="header" id="header">
+            <div class="max-w-container">
+                <div class="content-wrap">
+                    <div class="logo">
+                        <img
+                            src="assets/header-logo.svg"
+                            alt="Home page - Pulseboard"
+                        />
+                    </div>
+                    <div class="menu-and-cta">
+                        <nav class="main-menu" id="main-menu">
+                            <a href="index.html" class="main-menu-nav-link">Home</a>
+                            <a href="#" class="main-menu-nav-link">Product</a>
+                            <a href="pricing.html" class="main-menu-nav-link">Pricing</a>
+                            <a href="#" class="main-menu-nav-link">About us</a>
+                            <a href="#" class="main-menu-nav-link">Blog</a>
+                            <a href="#" class="main-menu-nav-link">Contact</a>
+                        </nav>
+                        <a href="#" class="btn dark">Free trial</a>
+                    </div>
+
+                    <!-- Mobile menu button: visible only on small screens. Opening the menu = Day 2 (state) -->
+                    <button
+                        class="menu-toggle"
+                        aria-label="Open menu"
+                        aria-expanded="false"
+                        aria-controls="main-menu"
+                    >
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main content -->
+        <main class="main-content">
+            <!--
+                PRICING SECTION – Task 3
+                Figma: Pricing (Monthly) and Pricing – Yearly
+                Title: Pricing plans that suit you
+                Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+                Billing toggle: Monthly / Yearly
+                Plans and prices: pricing-data.json
+            -->
+
+            <!--
+                FAQ SECTION – Task 2
+                Figma: Pricing → FAQ, component: FAQ item (Closed / Open)
+                Title: Frequently Asked Questions
+                Text: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt.
+                Questions:
+                1. How do I grow my business?
+                2. Can I cancel my subscription?
+                3. How do I contact the support?
+                4. Is a credit card required?
+                Every answer: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+            -->
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="max-w-container">
+                <div class="content-wrap">
+                    <div class="footer-nav-menus">
+                        <div class="menu-column">
+                            <p class="menu-column-title">Company</p>
+                            <nav class="footer-menu-column">
+                                <a href="#" class="footer-menu-link"
+                                    >About Us</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Why Choose Us</a
+                                >
+                                <a href="#" class="footer-menu-link">Pricing</a>
+                                <a href="#" class="footer-menu-link"
+                                    >Testimonial</a
+                                >
+                            </nav>
+                        </div>
+                        <div class="menu-column">
+                            <p class="menu-column-title">Resources</p>
+                            <nav class="footer-menu-column">
+                                <a href="#" class="footer-menu-link"
+                                    >Privacy Policy</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Terms and Conditions</a
+                                >
+                                <a href="#" class="footer-menu-link">Blog</a>
+                                <a href="#" class="footer-menu-link"
+                                    >Contact Us</a
+                                >
+                            </nav>
+                        </div>
+                        <div class="menu-column">
+                            <p class="menu-column-title">Product</p>
+                            <nav class="footer-menu-column">
+                                <a href="#" class="footer-menu-link"
+                                    >Project Management</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Time Tracker</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Time Schedule</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Lead Generate</a
+                                >
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="footer-logo-and-sign-up">
+                        <div class="footer-logo">
+                            <img
+                                src="assets/footer-logo.svg"
+                                alt="Home page - Pulseboard"
+                            />
+                        </div>
+                        <div class="footer-sign-up-form">
+                            <p>Subscribe to our Newsletter</p>
+                            <form action="#" class="form">
+                                <label
+                                    for="footer-email"
+                                    class="visually-hidden"
+                                    >Email</label
+                                >
+                                <input
+                                    type="email"
+                                    name="email"
+                                    id="footer-email"
+                                    placeholder="Enter your email"
+                                    class="form-input"
+                                />
+                                <button type="submit" class="btn light">
+                                    Subscribe
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
