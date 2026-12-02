@@ -1,0 +1,31 @@
+.btn {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    border-radius: var(--radius-12);
+    padding: var(--space-16) var(--space-40);
+    font-weight: var(--font-weight-medium);
+    transition: background-color 0.3s ease-in-out;
+
+    /* dark btn styles */
+    &.dark {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+        &:hover {
+            background-color: var(--color-primary-hover);
+            transition: background-color 0.3s ease-in-out;
+        }
+    }
+
+    /* light button styles */
+    &.light {
+        background-color: var(--color-white);
+        color: var(--color-primary);
+        border: 1px solid var(--color-light-violet);
+        &:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            transition: background-color 0.3s ease-in-out;
+        }
+    }
+}
