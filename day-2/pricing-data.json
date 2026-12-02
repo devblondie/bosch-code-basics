@@ -1,32 +1,59 @@
 {
-  "_comment": "Prices for the Monthly / Yearly toggle exercise. Figma: Pricing and Pricing – Yearly. Yearly = 10 × monthly (2 months free). Dummy data.",
-  "plans": [
-    {
-      "id": "regular",
-      "name": "Regular",
-      "subtitle": "Starter Plan",
-      "highlighted": false,
-      "features": ["Limited Projects", "Regular Support Business", "1 month Free Trial", "3GB storage", "Ads Preview"],
-      "price": { "monthly": "Free", "yearly": "Free" },
-      "billing": { "monthly": "For Limited Period", "yearly": "For Limited Period" }
-    },
-    {
-      "id": "platinum",
-      "name": "Platinum",
-      "subtitle": "For the best results",
-      "highlighted": true,
-      "features": ["Limited Projects", "Regular Support Business", "1 month Free Trial", "20GB storage", "Ads Preview"],
-      "price": { "monthly": "$342", "yearly": "$3,420" },
-      "billing": { "monthly": "For Limited Period", "yearly": "Billed yearly – 2 months free" }
-    },
-    {
-      "id": "standard",
-      "name": "Standard",
-      "subtitle": "Most popular",
-      "highlighted": false,
-      "features": ["Limited Projects", "Regular Support Business", "1 month Free Trial", "10GB storage", "Ads Preview"],
-      "price": { "monthly": "$234", "yearly": "$2,340" },
-      "billing": { "monthly": "Billing Monthly", "yearly": "Billed yearly – 2 months free" }
-    }
-  ]
+    "_comment": "Prices for the Monthly / Yearly toggle exercise. Figma: Pricing and Pricing – Yearly. Yearly = 10 × monthly (2 months free). Dummy data.",
+    "plans": [
+        {
+            "id": "regular",
+            "name": "Regular",
+            "subtitle": "Starter Plan",
+            "highlighted": false,
+            "features": [
+                "Limited Projects",
+                "Regular Support Business",
+                "1 month Free Trial",
+                "3GB storage",
+                "Ads Preview"
+            ],
+            "price": { "monthly": "Free", "yearly": "Free" },
+            "billing": {
+                "monthly": "For Limited Period",
+                "yearly": "For Limited Period"
+            }
+        },
+        {
+            "id": "platinum",
+            "name": "Platinum",
+            "subtitle": "For the best results",
+            "highlighted": true,
+            "features": [
+                "Limited Projects",
+                "Regular Support Business",
+                "1 month Free Trial",
+                "20GB storage",
+                "Ads Preview"
+            ],
+            "price": { "monthly": "$342", "yearly": "$3,420" },
+            "billing": {
+                "monthly": "For Limited Period",
+                "yearly": "Billed yearly – 2 months free"
+            }
+        },
+        {
+            "id": "standard",
+            "name": "Standard",
+            "subtitle": "Most popular",
+            "highlighted": false,
+            "features": [
+                "Limited Projects",
+                "Regular Support Business",
+                "1 month Free Trial",
+                "10GB storage",
+                "Ads Preview"
+            ],
+            "price": { "monthly": "$234", "yearly": "$2,340" },
+            "billing": {
+                "monthly": "Billing Monthly",
+                "yearly": "Billed yearly – 2 months free"
+            }
+        }
+    ]
 }
