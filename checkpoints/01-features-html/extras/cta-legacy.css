@@ -1,0 +1,51 @@
+/* =========================================================
+   Exercise 4: Replace the magic numbers
+   This CTA section was written quickly, "by eye".
+   Find every hard-coded color, size and spacing and replace it
+   with the matching token from tokens.css.
+   Then add :hover and :focus-visible to the button.
+   ========================================================= */
+
+.cta {
+    margin-top: 80px;
+    padding: 62px 0;
+    background: #e0e4fc;
+}
+
+.cta .container {
+    display: grid;
+    gap: 38px;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .cta .container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.cta h2 {
+    font-size: 47px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #1d2130;
+}
+
+.cta p {
+    margin-top: 22px;
+    font-size: 17px;
+    line-height: 26px;
+    color: #1d2130;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 38px;
+    border-radius: 10px;
+    background: #1c2030;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+}
