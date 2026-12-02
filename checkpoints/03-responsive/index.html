@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Pulseboard</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="css/tokens.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="stylesheet" href="css/buttons.css" />
+    </head>
+
+    <body>
+        <!-- Header -->
+        <header class="header" id="header">
+            <div class="max-w-container">
+                <div class="content-wrap">
+                    <div class="logo">
+                        <img
+                            src="assets/header-logo.svg"
+                            alt="Home page - Pulseboard"
+                        />
+                    </div>
+                    <div class="menu-and-cta">
+                        <nav class="main-menu" id="main-menu">
+                            <a href="#" class="main-menu-nav-link">Home</a>
+                            <a href="#" class="main-menu-nav-link">Product</a>
+                            <a href="#" class="main-menu-nav-link">Pricing</a>
+                            <a href="#" class="main-menu-nav-link">About us</a>
+                            <a href="#" class="main-menu-nav-link">Blog</a>
+                            <a href="#" class="main-menu-nav-link">Contact</a>
+                        </nav>
+                        <a href="#" class="btn dark">Free trial</a>
+                    </div>
+
+                    <!-- Mobile menu button: visible only on small screens. Opening the menu = Day 2 (state) -->
+                    <button
+                        class="menu-toggle"
+                        aria-label="Open menu"
+                        aria-expanded="false"
+                        aria-controls="main-menu"
+                    >
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main content -->
+        <main class="main-content">
+            <!-- Hero section -->
+            <section class="home-hero">
+                <div class="max-w-container">
+                    <div class="content-wrap">
+                        <h1 class="title">
+                            The Best Software to Grow your Sales and Services
+                        </h1>
+                        <p class="description">
+                            Lorem ipsum dolor sit amet, consetetur sadipscing
+                            elitr, sed diam nonumy eirmod tempor invidunt ut
+                            labore et dolore magna aliquyam erat.
+                        </p>
+                        <!-- Sign up form -->
+                        <div class="sign-up-form">
+                            <form action="#" class="form">
+                                <label for="email" class="visually-hidden"
+                                    >Email</label
+                                >
+                                <input
+                                    type="email"
+                                    name="email"
+                                    id="email"
+                                    placeholder="Enter your email"
+                                    class="form-input"
+                                />
+                                <button type="submit" class="btn dark">
+                                    Start free trial
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Dashboard image -->
+                        <div class="dashboard-image-wrap">
+                            <img src="assets/dashboard.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="svg-sphere">
+                        <svg
+                            width="1274"
+                            height="1209"
+                            viewBox="0 0 1274 1209"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <g filter="url(#filter0_f_9_733)">
+                                <path
+                                    d="M874 561C874 697.967 756.699 809 612 809C467.301 809 350 697.967 350 561C350 424.033 467.301 313 612 313C756.699 313 874 424.033 874 561Z"
+                                    fill="url(#paint0_radial_9_733)"
+                                />
+                            </g>
+                            <defs>
+                                <filter
+                                    id="filter0_f_9_733"
+                                    x="-50"
+                                    y="-87"
+                                    width="1324"
+                                    height="1296"
+                                    filterUnits="userSpaceOnUse"
+                                    color-interpolation-filters="sRGB"
+                                >
+                                    <feFlood
+                                        flood-opacity="0"
+                                        result="BackgroundImageFix"
+                                    />
+                                    <feBlend
+                                        mode="normal"
+                                        in="SourceGraphic"
+                                        in2="BackgroundImageFix"
+                                        result="shape"
+                                    />
+                                    <feGaussianBlur
+                                        stdDeviation="200"
+                                        result="effect1_foregroundBlur_9_733"
+                                    />
+                                </filter>
+                                <radialGradient
+                                    id="paint0_radial_9_733"
+                                    cx="0"
+                                    cy="0"
+                                    r="1"
+                                    gradientTransform="matrix(1227.88 2400.14 -2535.63 13489.5 90.607 -927)"
+                                    gradientUnits="userSpaceOnUse"
+                                >
+                                    <stop
+                                        offset="0.175497"
+                                        stop-color="#D798E1"
+                                    />
+                                    <stop
+                                        offset="0.275566"
+                                        stop-color="#9BFFA5"
+                                    />
+                                    <stop
+                                        offset="0.49892"
+                                        stop-color="#AED3FF"
+                                    />
+                                    <stop
+                                        offset="0.565292"
+                                        stop-color="#C9D4EF"
+                                    />
+                                    <stop
+                                        offset="0.656871"
+                                        stop-color="#CACFFA"
+                                    />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features section -->
+            <section class="home-features">
+                <div class="max-w-container">
+                    <div class="content-wrap">
+                        <p class="label">High-quality</p>
+                        <h2 class="title">
+                            We have the Best Solution for your Business
+                        </h2>
+
+                        <ul class="features-list">
+                            <li class="feature-card">
+                                <img
+                                    src="assets/icons/icon-security.svg"
+                                    alt=""
+                                />
+                                <h3 class="feature-title">
+                                    High security to protect from piracy
+                                </h3>
+                                <p class="feature-text">
+                                    Lorem ipsum dolor sit amet, consetetur
+                                    sadipscing elitr, sed diam nonumy.
+                                </p>
+                            </li>
+                            <li class="feature-card">
+                                <img
+                                    src="assets/icons/icon-quality.svg"
+                                    alt=""
+                                />
+                                <h3 class="feature-title">
+                                    Premium quality performance
+                                </h3>
+                                <p class="feature-text">
+                                    Lorem ipsum dolor sit amet, consetetur
+                                    sadipscing elitr, sed diam nonumy.
+                                </p>
+                            </li>
+                            <li class="feature-card">
+                                <img
+                                    src="assets/icons/icon-support.svg"
+                                    alt=""
+                                />
+                                <h3 class="feature-title">
+                                    Full time customer support - 24/7
+                                </h3>
+                                <p class="feature-text">
+                                    Lorem ipsum dolor sit amet, consetetur
+                                    sadipscing elitr, sed diam nonumy.
+                                </p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="max-w-container">
+                <div class="content-wrap">
+                    <div class="footer-nav-menus">
+                        <div class="menu-column">
+                            <p class="menu-column-title">Company</p>
+                            <nav class="footer-menu-column">
+                                <a href="#" class="footer-menu-link"
+                                    >About Us</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Why Choose Us</a
+                                >
+                                <a href="#" class="footer-menu-link">Pricing</a>
+                                <a href="#" class="footer-menu-link"
+                                    >Testimonial</a
+                                >
+                            </nav>
+                        </div>
+                        <div class="menu-column">
+                            <p class="menu-column-title">Resources</p>
+                            <nav class="footer-menu-column">
+                                <a href="#" class="footer-menu-link"
+                                    >Privacy Policy</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Terms and Conditions</a
+                                >
+                                <a href="#" class="footer-menu-link">Blog</a>
+                                <a href="#" class="footer-menu-link"
+                                    >Contact Us</a
+                                >
+                            </nav>
+                        </div>
+                        <div class="menu-column">
+                            <p class="menu-column-title">Product</p>
+                            <nav class="footer-menu-column">
+                                <a href="#" class="footer-menu-link"
+                                    >Project Management</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Time Tracker</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Time Schedule</a
+                                >
+                                <a href="#" class="footer-menu-link"
+                                    >Lead Generate</a
+                                >
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="footer-logo-and-sign-up">
+                        <div class="footer-logo">
+                            <img
+                                src="assets/footer-logo.svg"
+                                alt="Home page - Pulseboard"
+                            />
+                        </div>
+                        <div class="footer-sign-up-form">
+                            <p>Subscribe to our Newsletter</p>
+                            <form action="#" class="form">
+                                <label
+                                    for="footer-email"
+                                    class="visually-hidden"
+                                    >Email</label
+                                >
+                                <input
+                                    type="email"
+                                    name="email"
+                                    id="footer-email"
+                                    placeholder="Enter your email"
+                                    class="form-input"
+                                />
+                                <button type="submit" class="btn light">
+                                    Subscribe
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
