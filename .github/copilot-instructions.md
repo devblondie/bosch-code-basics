@@ -2,6 +2,32 @@
 
 This is a training project for UX designers. Keep code simple and readable.
 
+## About this project
+- A static website for a fictional brand, **Pulseboard**. Design: Figma file "Code Basics for Designers – Pulseboard".
+- Languages: **HTML, CSS and vanilla JavaScript only**. No framework, no build step, no npm.
+- Pages are opened with Live Server (needed for anything that loads a JSON file).
+
+## Folders
+- `day-1/` – the starting page: header, hero and footer.
+- `checkpoints/01-…`, `02-…`, `03-…` – the same page after each step of Day 1. Every folder is a complete, standalone copy.
+- `day-2/start/` – where we work on Day 2: `index.html` (Home) and `pricing.html` (Pricing + FAQ).
+- `day-2/faq-react/`, `day-2/faq-angular/` – reading examples only, they are not run.
+- When asked to change something, work only inside the folder that is mentioned (usually `day-2/start/`).
+
+## CSS files (in every folder)
+- `css/tokens.css` – design tokens from Figma. Read it, never change it.
+- `css/base.css` – reset and helpers like `.visually-hidden`. Don't change it.
+- `css/buttons.css` – `.btn` with the variants `.btn.dark` and `.btn.light`. Reuse these for buttons and button-like links.
+- `css/styles.css` – the Home page styles. `css/pricing.css` – the Pricing page styles.
+
+## Code style
+- Every section follows the same pattern:
+  `<section class="home-features"> <div class="max-w-container"> <div class="content-wrap"> … </div> </div> </section>`
+- Class names: lowercase with hyphens, named after the content (`.home-hero`, `.feature-card`, `.menu-column-title`).
+- CSS uses native nesting with `&`, grouped per section: `.home-features { .title { … } }`.
+- Comments mark each section in HTML (`<!-- Features section -->`) and CSS (`/* Home features section */`).
+- 4 spaces indentation (Prettier).
+
 ## Design tokens
 - Use only the CSS variables from `css/tokens.css` (the same file in every folder) for colors, spacing, radius and typography.
 - Never write hex colors, px spacing or font sizes directly in components.
