@@ -163,3 +163,11 @@
         }
     }
 }
+
+.btn-pink {
+    background-color: var(--pink);
+}
+
+.hero {
+    background-color: #648764;
+}

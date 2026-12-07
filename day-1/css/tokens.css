@@ -17,6 +17,7 @@
     --color-gray-100: #f4f5f7;
     --color-pink: #ffacac;
     --color-red: #ed0007;
+    --pink: #43333e;
 
     /* Gradients (Figma: paint styles, not variables) */
     --gradient-label: linear-gradient(90deg, #373fff 0%, #3acaf8 100%);
